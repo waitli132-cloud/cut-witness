@@ -1,0 +1,7 @@
+Picture splices and exclusive out points
+
+For a straight cut, the source and record spans both include their first picture and exclude their out point. Subtract decoded frame indices. A one-frame shot beginning at the last address of a second may end at the first legal address of the next second. A zero length shot cannot be reviewed here.
+
+Check source length against record length per event. Check the preceding record out against the next record in without sorting the events. Positive distance is a gap. Negative distance is an overlap. Do not coerce a speed change, dissolve, second track or time warp into a straight cut. The audio comparison cannot tell you how to repair a picture edit.
+
+In this handoff profile the event identifiers stay unique. A duplicated identifier is ambiguous even if both rows happen to have the same duration.

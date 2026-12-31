@@ -1,0 +1,7 @@
+Drop-frame numbering at minute transitions
+
+At 30000/1001 pictures per second, a 30-count label is an address. In DF mode, the successor of 00:00:59;29 is 00:01:00;02. Two label numbers disappear at this transition. Zero pictures disappear. The next tenth minute starts normally, so 00:09:59;29 advances to 00:10:00;00. Never invent a gap by subtracting the displayed numbers.
+
+Read HH:MM:SS;FF for DF and HH:MM:SS:FF for NDF in this profile. Count nominal frames since midnight. In DF subtract two for every elapsed minute except multiples of ten, including the current minute in the count. Reject skipped labels, a mixed separator, a missing FCM declaration, or an unsupported timebase. In NDF keep every address even though the physical cadence is the same.
+
+A reversed range needs a day or wrap convention before it can be interpreted. This single-day profile has neither. Ask the editor for a split list.

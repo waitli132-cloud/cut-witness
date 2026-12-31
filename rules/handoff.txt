@@ -1,0 +1,7 @@
+Handoff identity and clock origin
+
+An audio boundary needs the event it belongs to, a reference zero and two clock rates. For this profile the mixer sets sample zero at the first record in. Confirm the declared 30000/1001 picture rate and 48000 Hz sampling first. A matching screen label alone cannot distinguish a different sample origin, handles, pull-down or a resampled master.
+
+Read exactly one marker per picture boundary, in the original order. Each marker names the event about to start. END names the exclusive end of the final event. Require the ids to agree with the cut list. Require strictly increasing integer sample positions, starting at zero. Refuse guesses about missing, extra, repeated or shuffled rows.
+
+If the sidecar fails those checks, ask for a new export before interpreting drift. Matching markers check the supplied edit metadata only. Inspect media separately for picture content, resampling, latency or perceptual sync.

@@ -1,0 +1,7 @@
+Rounding phase at shared audio boundaries
+
+For a 48000 Hz sound master and 30000/1001 picture rate, one frame spans exactly 8008/5 sample periods. Keep the fractional remainder across edits. Define n as the record frame distance from the declared zero. The nearest sample index at that boundary is floor((8008*n + 2)/5) for n >= 0. Use this same index on both sides of each cut. Derive a segment length by subtracting the two rounded boundaries.
+
+Two 16-frame segments occupy 25626 and 25625 samples in that order from zero. Rounding each segment separately assigns 51252 samples to their combined duration, one too many. A later correction can restore the expected final length while moving an interior cut. Compare every cut, including the ones between apparently matching endpoints.
+
+A positive observed-minus-expected residual means the sound marker is late. This identifies a discrepancy in the supplied markers. It cannot establish what the sound contains.
