@@ -1,0 +1,115 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "cd80ba9a89806ac657478ed7dc81cc520ac2341d7b1f538de903600bece09f42",
+    "stateRoot": "sha256-876db5262cc05cdb2aa7a6c9f23f3248f3efa676234113b38afdc871ef5d8bd7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_2739dfdf71be4339b3365345",
+    "createdAt": "2026-12-30T17:13:27.596Z",
+    "imageId": "cuts",
+    "byteSha256": "cd80ba9a89806ac657478ed7dc81cc520ac2341d7b1f538de903600bece09f42",
+    "stateRoot": "sha256-876db5262cc05cdb2aa7a6c9f23f3248f3efa676234113b38afdc871ef5d8bd7",
+    "caller": {
+      "agentId": "mix",
+      "sessionId": "cut-witness"
+    },
+    "query": "rounding phase shared audio boundaries",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 4,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-876db5262cc05cdb2aa7a6c9f23f3248f3efa676234113b38afdc871ef5d8bd7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "rounding",
+              "phrase": false
+            },
+            {
+              "text": "phase",
+              "phrase": false
+            },
+            {
+              "text": "shared",
+              "phrase": false
+            },
+            {
+              "text": "audio",
+              "phrase": false
+            },
+            {
+              "text": "boundaries",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-4f49f8629deba3d2fe830e59185b327be4737001aaf3d84beea0c5b506d5da0e",
+      "hits": [
+        {
+          "objectId": "sha256-bea2add5847f4287aaf0a32575dcfb54c2a034cbb345e004f14ea9d75a18682e",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-4b7d0c74817035f6ecce0458c410a43aacefae85e1c0e1e61be454a698048155"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-876db5262cc05cdb2aa7a6c9f23f3248f3efa676234113b38afdc871ef5d8bd7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-4f49f8629deba3d2fe830e59185b327be4737001aaf3d84beea0c5b506d5da0e",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-bea2add5847f4287aaf0a32575dcfb54c2a034cbb345e004f14ea9d75a18682e",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-392dfe0eb40eac6e4f590383e12b45110c7e88fe530792d250e5ab98e21a8b47"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-bea2add5847f4287aaf0a32575dcfb54c2a034cbb345e004f14ea9d75a18682e",
+        "start": 0,
+        "end": 1006
+      }
+    ],
+    "recordDigest": "sha256-d644e50a1469c6a5f8dc60bd3a85abb8941d16913790c69769b50d1c5a5e698e"
+  }
+}
